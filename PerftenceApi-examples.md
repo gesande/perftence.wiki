@@ -1,4 +1,4 @@
-``
+<code>
 package net.sf.perftence;
 
 import net.sf.perftence.Executable;
@@ -39,4 +39,4 @@ private static Logger log() {
     return LOG;
 }
 }
-``
+</code>
