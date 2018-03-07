@@ -7,7 +7,6 @@
  * 
  * For example like this:
  */
-</code>
 @RunWith(DefaultTestRunner.class)
 public final class FluentBasedTestExample extends AbstractMultiThreadedTest {
 
@@ -100,3 +99,4 @@ public final class FluentBasedTestExample extends AbstractMultiThreadedTest {
     }
 
 }
+</code>
