@@ -1,12 +1,9 @@
+* First extend from AbstractMultiThreadedTest to get access to test entry points 
+* Then decorate with @RunWith using DefaultTestRunner (or or your test runner extending AbstractTestRunner to get the FailureNotifier stuff injected properly)
+
+* For example like this:
+
 <code>
-/**
- * First extend from AbstractMultiThreadedTest to get access to test entry
- * points 
- * Then decorate with @RunWith using DefaultTestRunner (or or your test runner
- * extending AbstractTestRunner to get the FailureNotifier stuff injected properly)
- * 
- * For example like this:
- */
 @RunWith(DefaultTestRunner.class)
 public final class FluentBasedTestExample extends AbstractMultiThreadedTest {
 
