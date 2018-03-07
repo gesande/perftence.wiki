@@ -6,5 +6,5 @@ See junitless api examples from [[PerftenceApi examples]]
 
 See ThreadEngineApi examples from [[ThreadEngineApi examples]]
 
-See using perftence-junit with Maven [[perftence-junit with maven]]
+See using perftence-junit with Maven [[Using perftence-junit with maven]]
 
