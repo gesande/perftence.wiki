@@ -34,6 +34,10 @@ public class ThreadEngineApiExample {
 This would printout the following to the console:
 
 DEBUG |                       main |                ThreadEngine.java:  63 | Starting  threads...
+
 DEBUG |                       main |                ThreadEngine.java:  67 | Threads started.
+
 INFO |         threadname-prefix0 |      ThreadEngineApiExample.java:  19 | My runnable got run. Nice :)
+
 DEBUG |                       main |                ThreadEngine.java:  44 | Threads 'cleared'.
+
