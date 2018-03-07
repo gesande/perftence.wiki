@@ -1,6 +1,6 @@
 Welcome to Perftence wiki!
 
-See fluent based test examples from [Fluent based examples]
+See fluent based test examples from  [[Fluent based examples]]
 
 See junitless api examples from [PerftenceApi examples]
 
